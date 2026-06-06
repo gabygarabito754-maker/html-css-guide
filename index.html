@@ -1,0 +1,376 @@
+<html>
+ <head>
+    <title>HTML & CSS Commands Guide</title>
+
+    <style>
+               body{
+                 background-color: lightblue;
+                 color: navy;
+                 font-family: Arial;
+                     }
+                  .box {
+                  background-color: white;
+                  border: 3px solid #003366;
+                  border-radius: 15px;
+                  padding: 20px;
+                  margin: 20px;
+                 box-shadow: 4px 4px 10px gray;
+                  }
+                .box2 {
+    background-color: white;
+    border: 3px solid #000000;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 4px 4px 10px gray;
+       }
+       .hoverbutton{
+    padding:10px 20px;
+    font-size:16px;
+}
+
+.hoverbutton:hover{
+    background-color:orange;
+    transform:scale(1.05);
+}
+.columns{
+    column-count:2;
+    column-gap:30px;
+}
+.navbar{
+    background-color:#003366;
+    padding:15px;
+    text-align:center;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-weight:bold;
+}
+img{
+    border-radius:10px;
+    max-width:100%;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+    background-color:#003366;
+    color:white;
+}
+h1{
+    text-align:center;
+    color:#003366;
+    font-size:48px;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+h2{
+    color:#003366;
+    font-size:30px;
+    font-weight:bold;
+}
+p{
+    font-size:18px;
+    line-height:1.6;
+}
+hr{
+    border: none;
+    height: 8px;
+    background: linear-gradient(to right, #003366, #4da6ff, #003366);
+    margin: 50px 0;
+    border-radius: 10px;
+}
+    </style>
+ </head>
+
+<body>
+
+    <div class="navbar">
+        <a href="#html">HTML Tags</a>
+         <a href="#css">CSS</a>
+    </div>
+      <h1>HTML and CSS for beginners</h1>
+         <p>Learn the basics of web design with examples and interactive elements!</p>
+             <hr>
+      <h2>What are HTML and CSS?</h2>
+         <div class="intro-section">
+
+    <div class="intro-text">
+          <h2>HTML</h2>
+            <p><strong>What is it?</strong></p>
+            <p>HTML (HyperText Markup Language) is the language used to create the structure of a webpage.</p>
+
+            <p><strong>What does it do?</strong></p>
+            <p>It defines elements such as headings, paragraphs, images, links, and other content that appears on a webpage.</p>
+        </div>
+    </div>
+
+    <div class="intro-image">
+        <img src="HTML.jpg" alt="HTML logo"width="200" height="150">
+    </div>
+
+</div>
+         <br><br>
+         <div class="intro-section">
+
+    <div class="intro-text">
+          <h2>CSS</h2>
+          <p><strong>What is it?</strong></p>
+            <p>CSS (Cascading Style Sheets) is a language used to style webpages.</p>
+
+            <p><strong>What does it do?</strong></p>
+            <p>It controls colors, fonts, spacing, borders, layouts, and interactive effects.</p>
+        </div>
+    </div>
+
+    <div class="intro-image">
+        <img src="CSS.jpg" alt="CSS logo" width="200" height="150">
+    </div>
+
+</div>
+             <hr>  
+             
+
+</div>
+       <h1 id="html">HTML TAGS</h1>
+         <div class="box">
+           <h2>&lt;h2&gt; Tag</h2>
+              <p><strong>What is it?</strong>
+
+                  The &lt;h2&gt; tag is an HTML heading tag used for section titles. It is smaller than &lt;h1&gt; but larger than normal text. </p>
+              <p><strong>What does it do?</strong>
+
+                  It divides a webpage into sections and helps organize information under the main heading.</p>
+              <p><strong>Syntax(2):</strong></p>
+                <img src="h1.png">
+              <p><strong>Example:</strong></p>
+                <h2>HTML Tags</h2>
+                  <p> <strong>Code Image for this example:</strong></p>
+                    <img src="EX22.png">
+                  </div>
+         <div class="box">
+              <h2>&lt;h1&gt; Tag</h2>
+               <p><strong>What is it?</strong>
+
+                  The &lt;h1&gt; tag is an HTML heading tag. It is the largest heading available in HTML.
+                                                                                                         </p>
+              <p><strong>What does it do?</strong>
+
+                  It creates the main title of a webpage and helps organize content for users and search engines.</p>
+              <p><strong>Syntax(1):</strong></p>
+                <img src="h1.png">
+              <p><strong>Example:</strong></p>
+                <h1>HTML Tags</h1>
+                  <p> <strong>Code Image for this example:</strong></p>
+                    <img src="ex2.png">
+          </div>
+
+             <div class="box">
+                   <h2>&lt;p&gt; Tag</h2>
+                   <p><strong>What is it?</strong>
+
+                  The &lt;p&gt; tag is an HTML paragraph tag that allows you to create paragraphs in your website. </p>
+                    <p><strong>What does it do?</strong>
+
+                  It displays regular text on a webpage. It is used for descriptions, information, and longer pieces of content.</p>
+                      <p><strong>Syntax:</strong></p>
+                       <img src="pp.png">
+                      <p><strong>Example:</strong></p>
+                    <p>HTML Tags</p>
+                   <p><strong> Code Image for this example:</strong></p>
+                    <img src="ex3.png">
+             </div>
+                <div class="box">
+                       <h2>&lt;a&gt; Tag</h2>
+                         <p><strong>What is it?</strong>
+
+                         The &lt;a&gt; tag is called the anchor tag. It is used to create hyperlinks. </p>
+                     <p><strong>What does it do?</strong>
+
+                        It allows users to click on text or buttons and navigate to another webpage, file, or section of a website.</p>
+                      <p><strong>Syntax:</strong></p>
+                         <img src="Ah.png">
+                      <p><strong>Example:</strong></p>
+                      <a href="https://www.google.com" target="_self">
+                         Google
+                           </a>
+                           <p> <strong>Code Image for this example:</strong></p>
+                        <img src="A (2).png">
+                  </div>
+                  <div class="box">
+           <h2>&lt;img&gt; Tag</h2>
+              <p><strong>What is it?</strong>
+
+                  The &lt;img&gt; tag is an HTML tag used to display images on a webpage.</p>
+              <p><strong>What does it do?</strong>
+
+                 It allows websites to show pictures, logos, icons, and graphics.</p>
+              <p><strong>Syntax:</strong></p>
+                <img src="img.png">
+              <p><strong>Example:</strong></p>
+                <img src="HTML.jpg"
+                    alt="HTML Logo"
+                    width="200"
+                    height="200">
+                  <p> <Strong>Code Image for this example:</Strong></p>
+                    <img src="ex10.png">
+                  </div>
+                <div class="box">
+           <h2>&lt;div&gt; Tag</h2>
+              <p><strong>What is it?</strong>
+
+                  The &lt;div&gt; tag is a container used to group other HTML elements together.</p>
+              <p><strong>What does it do?</strong>
+
+                  It helps organize content into sections and makes it easier to apply CSS styles such as colors, borders, spacing, and layouts.</p>
+              <p><strong>Syntax:</strong></p>
+                <img src="div.png">
+              <p><strong>Example:</strong></p>
+                <div>
+                    <h2>HTML Tags</h2>  
+                      <p>HTML is used to structure a webpage.</p>
+                </div>
+                  <p> <strong>Code Image for this example:</strong></p>
+                    <img src="di.png">
+                  </div>
+        <hr>
+        <h1 id="css">CSS (Cascading Style Sheets)</h1>
+</div>
+<div class="box">
+    <h2>General Style</h2>
+
+    <p><strong>What is it?</strong></p>
+
+    <p>General style controls the overall appearance of a webpage.</p>
+
+    <p><strong>What does it do?</strong></p>
+
+    <p>It changes background colors, font colors, and font types.</p>
+
+    <p><strong>Syntax:</strong></p>
+
+    <img src="1st.png">
+
+    <p><strong>Result:</strong></p>
+
+    <p>This webpage has a light blue background, navy text, and Arial font.</p>
+</div>
+<div class="box">
+    <h2>Borders</h2>
+
+    <p><strong>What is it?</strong></p>
+
+    <p>A border is a line around an element.</p>
+
+    <p><strong>What does it do?</strong></p>
+
+    <p>It helps separate and highlight content.</p>
+
+    <p><strong>Syntax:</strong></p>
+
+    <img src="bord.png">
+
+    <p><strong>Result:</strong></p>
+
+    <div style="border:3px solid blue; padding:10px;">
+        Example Border
+    </div>
+</div>
+<div class="box">
+    <h2>Padding</h2>
+
+    <p><strong>What is it?</strong></p>
+
+    <p>Padding is the space inside an element.</p>
+
+    <p><strong>What does it do?</strong></p>
+
+    <p>It creates space between the content and the border.</p>
+
+    <p><strong>Syntax:</strong></p>
+
+    <img src="padding.png">
+
+    <p><strong>Result:</strong></p>
+
+    <div style="border:3px solid blue; padding:30px;">
+        Example Padding
+    </div>
+</div>
+<div class="box">
+    <h2>Margin</h2>
+
+    <p><strong>What is it?</strong></p>
+
+    <p>Margin is the space outside an element.</p>
+
+    <p><strong>What does it do?</strong></p>
+
+    <p>It separates elements from each other.</p>
+
+    <p><strong>Syntax:</strong></p>
+
+    <img src="marg.png">
+
+    <p><strong>Result:</strong></p>
+
+    <div style="border:3px solid blue; margin:20px;">
+        Example Margin
+    </div>
+</div><div class="box">
+    <h2>Hover</h2>
+
+    <p><strong>What is it?</strong></p>
+
+    <p>The :hover selector changes an element when the mouse moves over it.</p>
+
+    <p><strong>What does it do?</strong></p>
+
+    <p>It makes websites more interactive.</p>
+
+    <p><strong>Syntax:</strong></p>
+
+    <img src="hov.png">
+    <p><strong>Example:</strong></p>
+    <button class="hoverbutton">Hover Over Me!</button>
+</div>
+<div class="box">
+    <h2>Columns</h2>
+
+    <p><strong>What is it?</strong></p>
+
+    <p>Columns split text into multiple vertical sections.</p>
+
+    <p><strong>What does it do?</strong></p>
+
+    <p>It makes text easier to read, similar to a newspaper.</p>
+
+    <p><strong>Syntax:</strong></p>
+
+    <img src="col.png">
+
+    <p><strong>Example:</strong></p>
+
+    <div class="columns">
+HTML is the language used to create the structure of a webpage. It allows developers to add headings, paragraphs, images, links, and other elements. CSS is used to control the appearance of a webpage. It can change colors, fonts, spacing, layouts, and animations. Together, HTML and CSS help developers create attractive and interactive websites that are easy to use and visually appealing.
+</div>
+</div>
+<hr>
+
+<div class="box">
+    <h2>Conclusion</h2>
+
+    <p>
+        HTML and CSS are the foundation of web development.
+        HTML provides the structure of a webpage, while CSS controls its appearance.
+        Together they allow developers to create attractive and interactive websites.
+    </p>
+</div>
+<footer>
+    Created by Gabriela Garabito | HTML & CSS Commands Guide
+</footer> 
+  </body>
+</html>
